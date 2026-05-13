@@ -11,7 +11,7 @@ import { Id } from "../_generated/dataModel";
 
 /**
  * SECURITY: Sanitize email for logging - preserves domain but masks local part
- * Example: john.doe@example.com -> j***e@example.com
+ * Example: ttuaiti@gmail.com -> t***i@gmail.com
  */
 function sanitizeEmailForLog(email: string | undefined): string | undefined {
   if (!email) return undefined;
