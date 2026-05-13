@@ -162,7 +162,7 @@ export async function getCurrentUserOrThrowForMutation(ctx: MutationCtx) {
   if (!userRecord) {
     console.log(`Auto-creating user record for Clerk ID: ${identity.subject}`);
     const userId = await ctx.db.insert("users", {
-      name: identity.name ?? identity.email ?? "Unknown User",
+      name: identity.name ?? identity.email ?? "Team AI Tu80",
       externalId: identity.subject,
       email: identity.email,
     });
